@@ -1,0 +1,87 @@
+HEART DISEASE PROFILER — EXPLORATORY DATA ANALYSIS
+=======================================================
+Dataset used : cleaned_heart.csv
+
+1. DATASET SHAPE
+   Rows    : 303
+   Columns : 14
+
+2. COLUMN NAMES
+   - age
+   - sex
+   - cp
+   - trestbps
+   - chol
+   - fbs
+   - restecg
+   - thalach
+   - exang
+   - oldpeak
+   - slope
+   - ca
+   - thal
+   - num
+
+3. DATA TYPES
+age           int64
+sex           int64
+cp            int64
+trestbps      int64
+chol          int64
+fbs           int64
+restecg       int64
+thalach       int64
+exang         int64
+oldpeak     float64
+slope         int64
+ca          float64
+thal        float64
+num           int64
+
+4. SUMMARY STATISTICS
+          count        mean        std    min    25%    50%    75%    max
+age       303.0   54.438944   9.038662   29.0   48.0   56.0   61.0   77.0
+sex       303.0    0.679868   0.467299    0.0    0.0    1.0    1.0    1.0
+cp        303.0    3.158416   0.960126    1.0    3.0    3.0    4.0    4.0
+trestbps  303.0  131.689769  17.599748   94.0  120.0  130.0  140.0  200.0
+chol      303.0  246.693069  51.776918  126.0  211.0  241.0  275.0  564.0
+fbs       303.0    0.148515   0.356198    0.0    0.0    0.0    0.0    1.0
+restecg   303.0    0.990099   0.994971    0.0    0.0    1.0    2.0    2.0
+thalach   303.0  149.607261  22.875003   71.0  133.5  153.0  166.0  202.0
+exang     303.0    0.326733   0.469794    0.0    0.0    0.0    1.0    1.0
+oldpeak   303.0    1.039604   1.161075    0.0    0.0    0.8    1.6    6.2
+slope     303.0    1.600660   0.616226    1.0    1.0    2.0    2.0    3.0
+ca        303.0    0.663366   0.934375    0.0    0.0    0.0    1.0    3.0
+thal      303.0    4.722772   1.938383    3.0    3.0    3.0    7.0    7.0
+num       303.0    0.937294   1.228536    0.0    0.0    0.0    2.0    4.0
+
+5. MISSING VALUE COUNTS
+age         0
+sex         0
+cp          0
+trestbps    0
+chol        0
+fbs         0
+restecg     0
+thalach     0
+exang       0
+oldpeak     0
+slope       0
+ca          0
+thal        0
+num         0
+
+6. TARGET DISTRIBUTION
+   Target column detected: num
+num
+0    164
+1     55
+2     36
+3     35
+4     13
+
+7. CHARTS GENERATED
+   - outputs/missing_values.png
+   - outputs/target_distribution.png
+   - outputs/correlation_heatmap.png
+   - outputs/feature_distributions.png
